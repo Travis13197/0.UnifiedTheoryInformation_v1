@@ -14,11 +14,10 @@ A record may preserve an error just as faithfully as it preserves a signal. A re
 ---
 
 ## Read the paper
-
+### Alphaxiv: Towards a Unified Theory of Information: An Operational Framework Based on Arithmetic Tensor Geometry
+- https://www.alphaxiv.org/abs/2612.physical-records-reconstruction-arithmetic-tensor-geometry
 - [English v1.1 manuscript — PDF, 76 pages](paper/Unified_Theory_of_Information_v1.1EN.pdf)
-- [English v1.1 manuscript — editable Word](paper/Unified_Theory_of_Information_v1.1EN.docx)
 - [Public alphaXiv record](https://www.alphaxiv.org/abs/2612.physical-records-reconstruction-arithmetic-tensor-geometry)
-- [Version and file provenance](docs/PROVENANCE.md)
 
 The PDF and editable Word file are the matched v1.1 pair prepared for this repository. Their SHA-256 hashes are recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt). The manuscript cites five related author works as specific scientific results; this repository contains the unified theory paper, not a claim that those papers are all new versions of one paper.
 
