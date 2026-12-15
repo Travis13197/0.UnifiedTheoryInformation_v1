@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use the code or framework, please cite the paper in preferred-citation."
+title: "Towards a Unified Theory of Information: An Operational Framework Based on Arithmetic Tensor Geometry"
+version: 1.1
+date-released: 2026-12-15
+type: software
+authors:
+  - family-names: Liu
+    given-names: Chuanyang
+repository-code: "https://github.com/Travis13197/0.UnifiedTheoryInformation_v1"
+url: "https://www.alphaxiv.org/abs/2612.physical-records-reconstruction-arithmetic-tensor-geometry"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Liu
+      given-names: Chuanyang
+  title: "Towards a Unified Theory of Information: An Operational Framework Based on Arithmetic Tensor Geometry"
+  journal: alphaXiv
+  year: 2026
+  url: "https://www.alphaxiv.org/abs/2612.physical-records-reconstruction-arithmetic-tensor-geometry"
